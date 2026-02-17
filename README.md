@@ -1,12 +1,10 @@
-# 🔐 Secure File Packer & Unpacker
+# Secure File Packer & Unpacker
 
-## 👨‍💻 Author
+## Author
 **Pranav Manoj Narkhede**  
 Technology: **Java (File Handling + Encryption + I/O Streams)**  
 
----
-
-# 📌 1. Project Overview
+# 1. Project Overview
 
 The **Secure File Packer & Unpacker** is a Java-based utility that:
 
@@ -22,9 +20,7 @@ This project simulates a simplified version of ZIP utilities but with:
 - Basic encryption logic
 - Full restoration capability
 
----
-
-# 🎯 2. Project Objective
+#  2. Project Objective
 
 The main objectives of this project are:
 
@@ -35,13 +31,11 @@ The main objectives of this project are:
 ✔ Learn Java File Handling & Streams  
 ✔ Understand header design and binary file structure  
 
----
-
-# 🏗️ 3. Project Architecture
+# 3. Project Architecture
 
 The project consists of:
 
-## 🔹 1. PackerFile.java
+## 1. PackerFile.java
 
 Responsible for:
 
@@ -51,9 +45,7 @@ Responsible for:
 - Encrypting file data
 - Writing metadata + encrypted data into archive
 
----
-
-## 🔹 2. UnpackerFile.java
+##  2. UnpackerFile.java
 
 Responsible for:
 
@@ -63,11 +55,8 @@ Responsible for:
 - Recreating original files
 - Restoring original file content
 
----
+# 4. Project Structure
 
-# 📂 4. Project Structure
-
-```
 Secure-File-Packer-Unpacker/
 │
 ├── PackerFile.java
@@ -77,9 +66,7 @@ Secure-File-Packer-Unpacker/
 ├── README.md
 ```
 
----
-
-# 🔐 5. Encryption Feature
+#  5. Encryption Feature
 
 While packing:
 
@@ -98,9 +85,7 @@ This ensures:
 ✔ Basic security layer  
 ✔ Learning of encryption logic  
 
----
-
-# 🧠 6. Custom Header Design
+#  6. Custom Header Design
 
 For each file, the packer stores:
 
@@ -115,9 +100,7 @@ This allows the unpacker to:
 - Extract correct number of bytes
 - Restore accurate file structure
 
----
-
-# 🌟 7. Key Features
+# 7. Key Features
 
 ✅ Folder-based file packing  
 ✅ Multiple file support  
@@ -126,11 +109,9 @@ This allows the unpacker to:
 ✅ Metadata Preservation  
 ✅ Exact File Restoration  
 ✅ Java File I/O Streams  
-✅ Binary File Handling  
+✅ Binary File Handling
 
----
-
-# 🚀 8. How to Compile & Execute
+# 8. How to Compile & Execute
 
 ## Step 1: Compile
 
@@ -138,8 +119,6 @@ This allows the unpacker to:
 javac PackerFile.java
 javac UnpackerFile.java
 ```
-
----
 
 ## Step 2: Run Packer
 
@@ -152,8 +131,6 @@ This will:
 - Create `PackedFile.txt`
 - Encrypt and pack all files
 
----
-
 ## Step 3: Run Unpacker
 
 ```bash
@@ -164,10 +141,8 @@ This will:
 - Read packed file
 - Decrypt content
 - Restore original files inside `OutputFolder`
-
----
-
-# 🧪 9. Demo Example
+- 
+# 9. Demo Example
 
 ### Packing
 
@@ -186,9 +161,7 @@ Unpacking completed successfully.
 After unpacking:
 All files are restored exactly same as original.
 
----
-
-# 🛡️ 10. Data Integrity & Restoration
+# 10. Data Integrity & Restoration
 
 ✔ File names remain same  
 ✔ File size remains same  
@@ -196,9 +169,7 @@ All files are restored exactly same as original.
 ✔ Supports multiple file types  
 ✔ No data corruption  
 
----
-
-# 📚 11. Learning Outcomes
+# 11. Learning Outcomes
 
 This project demonstrates:
 
@@ -210,6 +181,3 @@ This project demonstrates:
 - Basic encryption implementation
 - Folder traversal in Java
 - Real-world utility development
-
----
-
