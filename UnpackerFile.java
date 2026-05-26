@@ -112,18 +112,4 @@ class Unpacker
     }
 }
 
-class UnpackerFile
-{
-    public static void main(String[] args)
-    {
-        Scanner sobj = new Scanner(System.in);
 
-        System.out.println("Enter the name of packed file: ");
-        String fileName = sobj.nextLine();
-
-        Unpacker uobj = new Unpacker(fileName);
-        uobj.unpackFiles();
-
-        sobj.close();
-    }
-}

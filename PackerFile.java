@@ -126,21 +126,4 @@ class Packer
     }
 }
 
-class PackerFile
-{
-    public static void main(String[] args)
-    {
-        Scanner sobj = new Scanner(System.in);
 
-        System.out.println("Enter the name of folder: ");
-        String folderName = sobj.nextLine();
-
-        System.out.println("Enter the name of packed file: ");
-        String packName = sobj.nextLine();
-
-        Packer pobj = new Packer(folderName, packName);
-        pobj.packFiles();
-
-        sobj.close();
-    }
-}
